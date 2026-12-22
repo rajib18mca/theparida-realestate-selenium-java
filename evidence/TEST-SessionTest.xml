@@ -1,0 +1,8 @@
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="SessionTest" time="5.668" tests="5" errors="0" skipped="0" failures="0">
+  <testcase name="re21" classname="SessionTest" time="0.982">
+    </testcase>
+  <testcase name="re22" classname="SessionTest" time="1.455" />
+  <testcase name="re23" classname="SessionTest" time="0.731" />
+  <testcase name="re24" classname="SessionTest" time="0.61" />
+  <testcase name="re25" classname="SessionTest" time="0.534" />
+</testsuite>

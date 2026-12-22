@@ -1,0 +1,19 @@
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="WorkspaceTest" time="10.111" tests="16" errors="0" skipped="0" failures="0">
+  <testcase name="re29" classname="WorkspaceTest" time="0.896">
+    </testcase>
+  <testcase name="re30" classname="WorkspaceTest" time="0.43" />
+  <testcase name="re31" classname="WorkspaceTest" time="1.132" />
+  <testcase name="re32" classname="WorkspaceTest" time="0.815" />
+  <testcase name="re33" classname="WorkspaceTest" time="0.71" />
+  <testcase name="re34" classname="WorkspaceTest" time="0.751" />
+  <testcase name="re35" classname="WorkspaceTest" time="0.403" />
+  <testcase name="re36" classname="WorkspaceTest" time="0.649" />
+  <testcase name="re37" classname="WorkspaceTest" time="0.551" />
+  <testcase name="re38" classname="WorkspaceTest" time="0.725" />
+  <testcase name="re39" classname="WorkspaceTest" time="0.447" />
+  <testcase name="re40" classname="WorkspaceTest" time="0.097" />
+  <testcase name="re41" classname="WorkspaceTest" time="0.103" />
+  <testcase name="re42" classname="WorkspaceTest" time="0.3" />
+  <testcase name="re43" classname="WorkspaceTest" time="0.445" />
+  <testcase name="re50" classname="WorkspaceTest" time="0.289" />
+</testsuite>

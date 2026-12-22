@@ -1,0 +1,9 @@
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="PortfolioTest" time="13.745" tests="6" errors="0" skipped="0" failures="0">
+  <testcase name="re15" classname="PortfolioTest" time="0.517">
+    </testcase>
+  <testcase name="re16" classname="PortfolioTest" time="0.205" />
+  <testcase name="re17" classname="PortfolioTest" time="0.528" />
+  <testcase name="re18" classname="PortfolioTest" time="0.531" />
+  <testcase name="re19" classname="PortfolioTest" time="0.561" />
+  <testcase name="re20" classname="PortfolioTest" time="0.244" />
+</testsuite>
